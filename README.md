@@ -1,5 +1,5 @@
 # 💫 About Me:
-
+Exploring cybersecurity through [![TryHackMe](<img src="https://cdn-images.tryhackme.com/public-profile/adlenexess/badge-dark-01f43d310548.png" alt="adlenexess's TryHackMe badge." width="400">) 🔐 Exploring offensive and defensive security as a potential career path. Excited to learn, experiment, and grow! 🚀
 
 
 ## 🌐 Socials:
